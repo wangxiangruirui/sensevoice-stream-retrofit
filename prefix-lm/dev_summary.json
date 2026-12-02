@@ -1,0 +1,134 @@
+[
+  {
+    "file": "delegation/eval_gate/dev-clean_300_beam.json",
+    "subset": "dev-clean",
+    "tier_ms": 300,
+    "mode": "beam",
+    "greedy_wer": 5.52607739096674,
+    "beam_wer": 5.5001941244985115,
+    "lm_wer": 5.5001941244985115,
+    "oracle_coverage": 0.6475,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-clean_300_lm02.json",
+    "subset": "dev-clean",
+    "tier_ms": 300,
+    "mode": "lm02",
+    "greedy_wer": 5.52607739096674,
+    "beam_wer": 5.5001941244985115,
+    "lm_wer": 6.147275786204219,
+    "oracle_coverage": 0.6475,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-clean_660_beam.json",
+    "subset": "dev-clean",
+    "tier_ms": 660,
+    "mode": "beam",
+    "greedy_wer": 4.4389801993011515,
+    "beam_wer": 4.4389801993011515,
+    "lm_wer": 4.4389801993011515,
+    "oracle_coverage": 0.71,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-clean_660_lm02.json",
+    "subset": "dev-clean",
+    "tier_ms": 660,
+    "mode": "lm02",
+    "greedy_wer": 4.4389801993011515,
+    "beam_wer": 4.4389801993011515,
+    "lm_wer": 4.930762262197489,
+    "oracle_coverage": 0.71,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-clean_960_beam.json",
+    "subset": "dev-clean",
+    "tier_ms": 960,
+    "mode": "beam",
+    "greedy_wer": 4.141322634916526,
+    "beam_wer": 4.102497735214184,
+    "lm_wer": 4.102497735214184,
+    "oracle_coverage": 0.7275,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-clean_960_lm02.json",
+    "subset": "dev-clean",
+    "tier_ms": 960,
+    "mode": "lm02",
+    "greedy_wer": 4.141322634916526,
+    "beam_wer": 4.102497735214184,
+    "lm_wer": 4.555454898408179,
+    "oracle_coverage": 0.7275,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-other_300_beam.json",
+    "subset": "dev-other",
+    "tier_ms": 300,
+    "mode": "beam",
+    "greedy_wer": 15.776415645067134,
+    "beam_wer": 15.732632807939288,
+    "lm_wer": 15.732632807939288,
+    "oracle_coverage": 0.3775,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-other_300_lm02.json",
+    "subset": "dev-other",
+    "tier_ms": 300,
+    "mode": "lm02",
+    "greedy_wer": 15.776415645067134,
+    "beam_wer": 15.732632807939288,
+    "lm_wer": 16.15586690017513,
+    "oracle_coverage": 0.3775,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-other_660_beam.json",
+    "subset": "dev-other",
+    "tier_ms": 660,
+    "mode": "beam",
+    "greedy_wer": 11.514886164623467,
+    "beam_wer": 11.500291885580852,
+    "lm_wer": 11.500291885580852,
+    "oracle_coverage": 0.4775,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-other_660_lm02.json",
+    "subset": "dev-other",
+    "tier_ms": 660,
+    "mode": "lm02",
+    "greedy_wer": 11.514886164623467,
+    "beam_wer": 11.500291885580852,
+    "lm_wer": 12.15703444249854,
+    "oracle_coverage": 0.4775,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-other_960_beam.json",
+    "subset": "dev-other",
+    "tier_ms": 960,
+    "mode": "beam",
+    "greedy_wer": 10.88733216579101,
+    "beam_wer": 10.901926444833625,
+    "lm_wer": 10.901926444833625,
+    "oracle_coverage": 0.4975,
+    "device": "cuda"
+  },
+  {
+    "file": "delegation/eval_gate/dev-other_960_lm02.json",
+    "subset": "dev-other",
+    "tier_ms": 960,
+    "mode": "lm02",
+    "greedy_wer": 10.88733216579101,
+    "beam_wer": 10.901926444833625,
+    "lm_wer": 11.339754816112084,
+    "oracle_coverage": 0.4975,
+    "device": "cuda"
+  }
+]

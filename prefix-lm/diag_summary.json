@@ -1,0 +1,90 @@
+[
+  {
+    "file": "dev-clean_300_beam20.json",
+    "subset": "dev-clean",
+    "tier_ms": 300,
+    "lm_normalize": false,
+    "greedy_wer": 9.179926560587516,
+    "beam_wer": 9.179926560587516,
+    "lm_wer": 9.179926560587516,
+    "oracle_coverage": 0.56,
+    "oracle_token_error_rate": 1.27
+  },
+  {
+    "file": "dev-clean_300_lm_norm.json",
+    "subset": "dev-clean",
+    "tier_ms": 300,
+    "lm_normalize": true,
+    "greedy_wer": 9.179926560587516,
+    "beam_wer": 9.179926560587516,
+    "lm_wer": 9.179926560587516,
+    "oracle_coverage": 0.56,
+    "oracle_token_error_rate": 1.27
+  },
+  {
+    "file": "dev-clean_660_beam20.json",
+    "subset": "dev-clean",
+    "tier_ms": 660,
+    "lm_normalize": false,
+    "greedy_wer": 8.017135862913097,
+    "beam_wer": 8.078335373317014,
+    "lm_wer": 8.078335373317014,
+    "oracle_coverage": 0.6,
+    "oracle_token_error_rate": 1.07
+  },
+  {
+    "file": "dev-clean_660_lm_norm.json",
+    "subset": "dev-clean",
+    "tier_ms": 660,
+    "lm_normalize": true,
+    "greedy_wer": 8.017135862913097,
+    "beam_wer": 8.078335373317014,
+    "lm_wer": 8.078335373317014,
+    "oracle_coverage": 0.6,
+    "oracle_token_error_rate": 1.07
+  },
+  {
+    "file": "dev-other_300_beam20.json",
+    "subset": "dev-other",
+    "tier_ms": 300,
+    "lm_normalize": false,
+    "greedy_wer": 10.680190930787589,
+    "beam_wer": 10.620525059665871,
+    "lm_wer": 10.620525059665871,
+    "oracle_coverage": 0.48,
+    "oracle_token_error_rate": 1.49
+  },
+  {
+    "file": "dev-other_300_lm_norm.json",
+    "subset": "dev-other",
+    "tier_ms": 300,
+    "lm_normalize": true,
+    "greedy_wer": 10.680190930787589,
+    "beam_wer": 10.620525059665871,
+    "lm_wer": 10.620525059665871,
+    "oracle_coverage": 0.48,
+    "oracle_token_error_rate": 1.49
+  },
+  {
+    "file": "dev-other_660_beam20.json",
+    "subset": "dev-other",
+    "tier_ms": 660,
+    "lm_normalize": false,
+    "greedy_wer": 7.458233890214797,
+    "beam_wer": 7.5178997613365155,
+    "lm_wer": 7.5178997613365155,
+    "oracle_coverage": 0.58,
+    "oracle_token_error_rate": 0.95
+  },
+  {
+    "file": "dev-other_660_lm_norm.json",
+    "subset": "dev-other",
+    "tier_ms": 660,
+    "lm_normalize": true,
+    "greedy_wer": 7.458233890214797,
+    "beam_wer": 7.5178997613365155,
+    "lm_wer": 7.5178997613365155,
+    "oracle_coverage": 0.58,
+    "oracle_token_error_rate": 0.95
+  }
+]
